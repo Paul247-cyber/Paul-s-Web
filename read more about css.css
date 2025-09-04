@@ -1,0 +1,46 @@
+body {
+  background: #f0f0f0;
+  font-family: 'Comic Sans MS', cursive, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.css-container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.13);
+  text-align: center;
+  transition: box-shadow 0.3s;
+}
+
+h1 {
+  color: #4c4cff;
+  font-size: 2.5rem;
+}
+
+.css-fact {
+  color: #333;
+  font-size: 1.3rem;
+  margin: 1.5rem 0;
+  transition: color 0.3s, font-size 0.3s;
+}
+ .fun-btn {
+  background-color: #4c4cff;
+  border: 5px solid black;
+  padding: 10px;
+  border-radius: 30px;
+  color: white;
+  transition: all 1s ease-in-out;
+}
+.fun-btn:hover {
+  background-color: red;
+  transform: scale(1.1, 1.1);
+}
+
+
+
+
+

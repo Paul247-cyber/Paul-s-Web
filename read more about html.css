@@ -1,0 +1,156 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Indie+Flower&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f7cac9 0%, #92a8d1 100%);
+  font-family: 'Roboto', Arial, sans-serif;
+  color: #333;
+}
+
+header {
+  background: #fff;
+  text-align: center;
+  padding: 2rem 1rem 1rem 1rem;
+  box-shadow: 0 4px 8px rgba(70, 130, 180, 0.08);
+}
+
+h1 {
+  font-family: 'Indie Flower', cursive;
+  font-size: 2.8rem;
+  color: #4a4e69;
+  margin: 0;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  color: #9a8c98;
+  margin-top: 0.5rem;
+}
+
+main {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: rgba(255,255,255,0.90);
+  border-radius: 18px;
+  box-shadow: 0 8px 24px rgba(70, 130, 180, 0.12);
+}
+
+main h2 {
+    align-items: center;
+    text-align: center;
+    text-decoration: underline;
+}
+
+main img {
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+} 
+
+.description-card {
+  text-align: center;
+  padding-bottom: 1.5rem;
+}
+
+.html-img {
+  width: 120px;
+  border-radius: 50%;
+  margin-bottom: 1rem;
+  border: 4px solid #f7cac9;
+  box-shadow: 0 4px 16px rgba(70, 130, 180, 0.15);
+}
+
+.description-card h2 {
+  font-family: 'Indie Flower', cursive;
+  font-size: 2rem;
+  margin: 0.5rem 0;
+  color: #22223b;
+}
+
+.description-card p {
+  font-size: 1.06rem;
+  line-height: 1.7;
+  margin-bottom: 1rem;
+}
+
+.components-list h2 {
+  font-family: 'Indie Flower', cursive;
+  color: #22223b;
+  margin-top: 0;
+}
+
+.components-list ul {
+  list-style-type: "🎉  ";
+  padding-left: 1.2em;
+  font-size: 1.05rem;
+}
+
+.components-list li {
+  margin: 0.5em 0;
+}
+
+.tag {
+  background: #f7cac9;
+  color: #22223b;
+  padding: 0.2em 0.5em;
+  border-radius: 6px;
+  font-family: monospace;
+  font-size: 0.96em;
+}
+
+footer {
+  background: #fff;
+  text-align: center;
+  padding: 1rem 0;
+  font-size: 1rem;
+  color: #22223b;
+  margin-top: 2rem;
+  border-top: 2px solid #f7cac9;
+}
+
+.heart {
+  color: #e63946;
+  font-size: 1.2em;
+  vertical-align: middle;
+}
+
+button {
+    background-color: rgba(255, 0, 0, 0.884);
+    backdrop-filter: blur(30px);
+    color: white;
+    padding: 10px 10px;
+    border: 5px 5px solid black;
+    border-radius: 10px;
+    text-decoration: underline double;
+} 
+
+button:hover {
+    box-shadow:0.1px 3px 6px black;
+    transform: scale(1, 1);
+    background-color: blue;
+}
+
+.img {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-left: 350px;
+  /* display: flex; */
+  /* flex-direction: column; */
+  /* background-color: black; */
+  
+}
+.animate-header {
+  animation: shake 1.2s cubic-bezier(.36,.07,.19,.97) both;
+}
+
+
+.confetti {
+  position: fixed;
+  top: 0;
+  pointer-events: none;
+  animation: confetti-fall linear forwards;
+  z-index: 9999;
+}
